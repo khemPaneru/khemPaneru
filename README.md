@@ -8,7 +8,7 @@
 🎓 Graduate in **Computer Systems & Networking Technician** from Canadore College  
 💻 **CompTIA A+ Certified** with hands-on troubleshooting skills  
 ☁️ **Microsoft Certified: Azure Fundamentals**  
-☁️ **Microsoft Certified: MD-102**   
+☁️ **Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)**   
 🐍 Completed **Harvard CS50 Python**  
 
 🔧 Interested in IT Support, System Administration, Networking, and Cloud technologies.
